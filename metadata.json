@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Letter Assistant for Visually Impaired",
+  "description": "An AI-powered application that uses the device camera to scan letters, provides an audio summary, reads the full text on demand, and helps create calendar events from the content. Designed with accessibility in mind for visually impaired users.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
